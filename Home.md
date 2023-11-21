@@ -18,7 +18,7 @@ On this page you can see the event data in detail, create them and join them.
 
 Clicking on one of the events shows the data for it.
 
-![Activity](https://github.com/Jacobosr3/ConnectSport/tree/master/recursos/activity.png)
+![Activity](https://github.com/Jacobosr3/ConnectSport/blob/master/recursos/activity.png)
 
 As you can see, the activity will show the selected search
 
