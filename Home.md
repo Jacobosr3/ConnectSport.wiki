@@ -30,6 +30,8 @@ The map shows us all the locations of the events, showing us our current locatio
 
 The profile shows us our user's data. Separately we can see the information on terms and conditions that we have previously accepted and log out.
 
+
+this video
 ![Video](https://github.com/Jacobosr3/ConnectSport/blob/master/recursos/VídeoConnectSport.mp4)
 
 
